@@ -1,0 +1,74 @@
+[
+  {
+    "id": "MSG-001",
+    "channel": "email",
+    "subject": "Cobrança duplicada na fatura",
+    "body": "Olá, fui cobrado duas vezes na fatura deste mês no valor de R$ 149,90 cada. O pedido #10432 deveria ter sido cobrado apenas uma vez. Podem verificar e fazer o reembolso?"
+  },
+  {
+    "id": "MSG-002",
+    "channel": "chat",
+    "subject": "Aplicativo está quebrado",
+    "body": "O app crashou e mostra erro 500 toda vez que tento salvar. Isso é urgente, estou em produção e perdendo trabalho. Não funciona de jeito nenhum!"
+  },
+  {
+    "id": "MSG-003",
+    "channel": "email",
+    "subject": "Sugestão de funcionalidade",
+    "body": "Seria ótimo se vocês pudessem adicionar exportação para CSV no painel. Isso ajudaria muito o meu fluxo. Fica como sugestão para o roadmap."
+  },
+  {
+    "id": "MSG-004",
+    "channel": "email",
+    "subject": "Atendimento péssimo",
+    "body": "Estou extremamente decepcionado e furioso. O atendimento foi horrível e inaceitável. Quero registrar uma reclamação formal sobre o suporte."
+  },
+  {
+    "id": "MSG-005",
+    "channel": "chat",
+    "subject": "Não consigo acessar minha conta",
+    "body": "Esqueci a senha e o login está bloqueado. Preciso de um reset de acesso à conta o quanto antes, pois preciso entrar hoje. Meu email é cliente@example.com."
+  },
+  {
+    "id": "MSG-006",
+    "channel": "email",
+    "subject": "Como faço para integrar a API?",
+    "body": "Olá, como faço para começar a usar a API de vocês? Existe um tutorial ou documentação com um passo a passo? Onde encontro as chaves?"
+  },
+  {
+    "id": "MSG-007",
+    "channel": "email",
+    "subject": "Obrigado pelo ótimo suporte",
+    "body": "Só queria agradecer! O suporte foi excelente e resolveu meu problema rapidamente. Adoro o produto de vocês."
+  },
+  {
+    "id": "MSG-008",
+    "channel": "chat",
+    "subject": "Reembolso da assinatura",
+    "body": "Cancelei minha assinatura mas continuo sendo cobrado no cartão. Gostaria do reembolso do pagamento de US$ 29,00 referente à fatura #5567."
+  },
+  {
+    "id": "MSG-009",
+    "channel": "email",
+    "subject": "Bug ao exportar relatório",
+    "body": "Encontrei um bug: ao exportar o relatório em PDF, o sistema gera uma exception e o arquivo vem corrompido. Acontece sempre. Podem corrigir?"
+  },
+  {
+    "id": "MSG-010",
+    "channel": "email",
+    "subject": "Dúvida geral",
+    "body": "Bom dia, gostaria de saber mais sobre os planos disponíveis e se há um período de teste. Obrigado."
+  },
+  {
+    "id": "MSG-011",
+    "channel": "chat",
+    "subject": "Sistema fora do ar",
+    "body": "URGENTE: o sistema inteiro está fora do ar para toda a empresa. Ninguém consegue acessar. Precisamos de ajuda imediatamente, isso está afetando produção."
+  },
+  {
+    "id": "MSG-012",
+    "channel": "email",
+    "subject": "Pedido de nova integração",
+    "body": "Vocês poderiam adicionar integração com o Slack? Seria uma funcionalidade muito útil para nossa equipe. Deixo como wish para o roadmap."
+  }
+]
